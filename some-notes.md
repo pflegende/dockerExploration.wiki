@@ -1,5 +1,11 @@
 ### some notes
 
+**FROM scratch**
+
+When using a parent image, you are using an existing image on which you base a new one. Using a base image means you are starting from scratch (which is exactly how you would define it: FROM scratch).
+
+https://phoenixnap.com/kb/create-docker-images-with-dockerfile
+
 ***
 
 configuring-docker-for-use-with-github-packages
