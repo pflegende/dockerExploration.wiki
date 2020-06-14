@@ -1,4 +1,11 @@
 gitlab reg? ==?
+
+> **solved**:
+
+> only through project entry in the gitlab repo:
+> https://gitlab.com/pflegende/dockerexploration-subproject2github/container_registry
+
+
 https://gitlab.com/gitlab-org/container-registry
 
 but not available (only "trial", also with login):
