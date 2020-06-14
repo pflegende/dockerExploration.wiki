@@ -1,6 +1,9 @@
 Welcome to the dockerExploration wiki!
 
 - intro
+coming soon
 - content
 
-coming soon
+[some-notes](https://github.com/pflegende/dockerExploration/wiki/some-notes#some-notes)
+
+
