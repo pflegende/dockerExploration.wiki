@@ -1,6 +1,11 @@
 ### some notes
 
+***
+docker from own app (by defa docker-repo-img )
 
+14 Juni 2020 15:20
+
+https://www.stereolabs.com/docs/docker/creating-your-image/
 
 ***
 14 Juni 2020 14:22
