@@ -1,6 +1,13 @@
 ### some notes
 
 ***
+autouild; from github(?)
+
+https://docs.docker.com/docker-hub/builds/
+
+
+
+***
 docker from own app (by defa docker-repo-img )
 
 14 Juni 2020 15:20
