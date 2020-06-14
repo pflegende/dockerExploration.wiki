@@ -14,6 +14,9 @@ Note: You must pull the image using IMAGE_NAME:VERSION and not using IMAGE_NAME:
 
 https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem
 
+docker:
+https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-docker-for-use-with-github-packages
+
 ### howto for container file ; NOT image ???
 
 
