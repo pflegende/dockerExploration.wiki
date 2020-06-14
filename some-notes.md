@@ -1,7 +1,17 @@
 ### some notes
 
 ***
-autouild; from github(?)
+
+configuring-docker-for-use-with-github-packages
+
+14 Juni 2020 15:35
+
+https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-docker-for-use-with-github-packages#publishing-a-package
+
+
+
+***
+autobuild; from github(?)
 
 https://docs.docker.com/docker-hub/builds/
 
