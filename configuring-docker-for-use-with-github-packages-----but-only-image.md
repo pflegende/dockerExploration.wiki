@@ -7,6 +7,10 @@ https://about.gitlab.com/blog/2016/05/23/gitlab-container-registry/
 
 Why?
 
+max be "upgrade in gitLab" (this was in the intro)
+
+https://docs.gitlab.com/ee/user/packages/container_registry/index.html
+
 ***
 
 ### pull
