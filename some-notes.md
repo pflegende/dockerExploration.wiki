@@ -8,6 +8,10 @@ configuring-docker-for-use-with-github-packages
 
 https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-docker-for-use-with-github-packages#publishing-a-package
 
+Details:
+->
+
+https://github.com/pflegende/dockerExploration/wiki/configuring-docker-for-use-with-github-packages-----but-only-image
 
 
 ***
