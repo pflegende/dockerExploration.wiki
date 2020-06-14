@@ -1,3 +1,14 @@
+gitlab reg? ==?
+https://gitlab.com/gitlab-org/container-registry
+
+but not available (only "trial", also with login):
+
+https://about.gitlab.com/blog/2016/05/23/gitlab-container-registry/
+
+Why?
+
+***
+
 ### pull
 
 https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-docker-for-use-with-github-packages
