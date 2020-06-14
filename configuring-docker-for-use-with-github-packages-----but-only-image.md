@@ -1,9 +1,10 @@
-gitlab reg? ==?
+gitlab container registry? ==?
 
 > **solved**:
 
 > only through project entry in the gitlab repo:
 > https://gitlab.com/pflegende/dockerexploration-subproject2github/container_registry
+> container registry "inner" help: https://gitlab.com/help/user/packages/container_registry/index
 
 
 https://gitlab.com/gitlab-org/container-registry
